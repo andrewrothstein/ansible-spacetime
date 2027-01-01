@@ -1,6 +1,6 @@
 ---
 # defaults file for spacetime
-spacetime_ver: 1.0.0
+spacetime_ver: 2.19.0
 spacetime_mirror: https://github.com/clockworklabs/SpacetimeDB/releases/download
 
 spacetime_os_map:
@@ -23,3 +23,480 @@ spacetime_checksums:
     aarch64-unknown-linux-gnu: sha256:9aa0fcd339c6124d0a525a7d38935a9d4269942bf0203264d25d1825a7878118
     # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.0.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
     x86_64-unknown-linux-gnu: sha256:87ee28789393408a0b41e5c57844364c9981b3f63795c9a72a84107c366e371b
+  '1.0.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.0.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:a92f573956a097cf39be938254894b63cb6a35438a399a9410244c692241952f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.0.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:e8cd4eb2989747da71f0daa68452190c130fc34ee602864fb3969796be3761ee
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.0.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:a70deb4f15e8a9383602228ab448f0de794b2252e0dd828cd330189c10fb2cc5
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.0.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:747c5bf6135b4307f0c3d089529e881387adc6ba3daaf1501b21ce849318915d
+  '1.1.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:66aee79372d37b1def07af515bf4875eb01fd9988eef0212c0b6da8ab86cf4e6
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:82837d1c6aba923a55d9db0c2cf65306aa112bff671785e5b861679e43b9bd1d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:7a7809ddb756f67b2801a66bb30b59f5c4bac031f13314bf1649329461c8afe0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:b7b5784e43d641fcc7f0f52444bab538c68a859e229f811908b2a29dcda84a29
+  '1.1.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:fa0424ce4d34b6862ac932ea5a0b8cc6b7b6dac0d92e98750b43c05be442484c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:311bbc2218a6795740e243516921c1c59cfc313b53bbd2ffe92b5c3688a9f676
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:0d68c0cc2eddb5d4a28fc05636443b72aa0e136cf942cd096d90428de9810e37
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:224e0e06ea8adffd21a94382663081ae37d4be1aee21b02cad74cf6a13d8419d
+  '1.1.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:0d31ffe88e5e6112c5024ec412493229108bd6232da585df74a2ebbd41932905
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:2c0dd09d5bde713260940f63c1cf26c8afc74cd91e91262efa8c3a5e8442c11a
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:bc1f071f9acb2d2743f7b91a906e72a7ef4f1f960b7627fbb0677ea6dcfa938f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.1.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:405043af3e3d8b6ccafa9cc880b9204a997dea61099a81eef1533b42b5c02a15
+  '1.2.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.2.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:12ab1a46d14ad7065a8160e5ab4bc56b171a5d2e971ddd419a5360b1b02c5e99
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.2.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:92dd1fe505519f282cfd60d8ab29f95a155bf2ac31cc13f6fe63ecb5877556b6
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.2.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:cb81198608faa33abd2ee6f4143f2615b0c18e37441e66b4a57242ffe5498140
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.2.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:8e525ce56432982676dc77cf68f8908ecd31bde16382cf82306fc0816dcf52de
+  '1.3.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:be9ebe9a7aefffc0c08ff6cba2d96d077ccb6cf35799c1d3a68b2e09a1b0cabb
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:99da5fb230f427c4bb3096898eeb43d6b94537c14494043877c2bf0eb0861f31
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:a8f62efec5d71aac31dfa93f83e409d29cb70fe91d0e26d9e975e1db1e604b7d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:bad2411291a16475a71d1dc1742bd8e070e993510fd55c3e869c28593aa98dea
+  '1.3.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:c34c6e9a03bc143f1845165d2428ea283c88fbbf1f5d1ab41641035d00920ce2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:11bd2c578e8fa6eedf57f24f21ee357da7fd04eaf3cd6debcef0ac37fa9722b8
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:4030623da0707372a4f24a3f5ab5290614482ba9e968f514cdf463eaac204dc0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:81a89cdce4f5c7f7f08bc747bb19628a814b0f11a6ee232095b29c3bf5536902
+  '1.3.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:02ee7a8f5f710445081685742520c5588f1885da6ed20967ae7030312b1d0a33
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:e6394fa735f21d6e835536d2fa83e0c807fa549b82c7f40fa1dc54c6d1ca561e
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:c16411dc99d8f86438b6e509e7a2bf177ce50af8a10d1c289493c558d87b509b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.3.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:d5876c6bd5a06a9c76a99c149932b34bcb6685c22ae6d28c6e38bdc36e94ce5c
+  '1.4.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.4.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:8488cb55133c42dfd30a8be1e0fc712ca4f5733e8e9db0a95ae5052b503d43eb
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.4.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:1d54ab767f7c5acb40690a5ea57d36b480872f7c9ae2bb44b89bb6bce16d6e31
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.4.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:7842bc896be9a4c65bc043ee7239d5c9dbb6625dca14e18b71e303a336d48445
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.4.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:5a677a1e19a48d524eb877ac48565395ae0216fc5f6ca6d98d762bf67b3d880d
+  '1.5.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.5.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:c5464d0e6fc882ea0ec35d08641a692b519881c5183ff7cc58f076f752dfb145
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.5.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:9eb6d8c217c5fb40f3d9b2ef3e39329bddb13eaccd5fb673bfb6b1e8108ec771
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.5.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:3a64e2291d6c2fde35591a146342a2b6d3457d45253a8ea934b454ffa4f6dbe8
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.5.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:5e9d32afd83034249b8e98332eb3e478a383ab069482695986589bc3acc163ee
+  '1.6.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.6.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:caf0820a95f23c6395a5e9398d593e04842140060f9427671e986566500527ff
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.6.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:d933bc7cb98facecd3311ca2ee60571d923ac016e1a54c6a95b337e9b66c8e30
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.6.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:80e726f20f4a823d71fae2b62822123baad4208c239aead4a0fad4bf7c08f6a7
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.6.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:aab423cb35fad916a33622549b92786b4181d4fe5e6ebcf5115ce051dab50073
+  '1.7.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.7.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:657e6e19a8e8678bcc413fe4e73a381efbab733ca70e8a99dc5460d6fc944275
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.7.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:16831c33180e1a30bed49be19dcd8163cc1051634ba4881e58456029c160c7eb
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.7.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:6f96f1f4467da159009e9a51d04499e5493d227d2c81ab7a153cd11e739fb848
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.7.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:d22d13bbc0712dd8bc66b57f18afaf38d241b56154dabe314bb988a42710b357
+  '1.8.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.8.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:23943fd9590f07a8cd8ff8030eeb080caf9f700b46c7beec2dae60a7b5d46774
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.8.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:92ab7fe30a512a226125386fd8e6c5f5695c4383b1c77154dbd03f48e7a0558a
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.8.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:79f7164018ae61ec0be0c6f2797b1e8307329cba1ddf15db1724c7ac3264ee28
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.8.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:eaa166d2eb513514df97d8254a1ead86f4fa118fd12a855ed6c9123d13a8ccd8
+  '1.9.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.9.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:4dddfee0c75ce01e6e5c763502839dd0bd97aed5396688a64f1e316809cfcc96
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.9.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:56fab18de24b019215fc293dafa3df0b2166ff63a27e77728e817d1b11c87e79
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.9.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:1470e0658520c32aa781006e2cd0cad9ecfe69f0cfd40d3de151c23ecb795b9a
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.9.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:94797e6d9afcb925b1ca63dd3362ea47525abba461946d67065b8df1f060e231
+  '1.10.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.10.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:1f6548e01b1516352d8f9aa0d0f48029b7e225cdf5df1f25cbea0f03669bf9dc
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.10.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:c052ff5dcfad16fd075fa02f9c1a98d3c701a62801f64a8374f610a42f1c5036
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.10.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:1b5ed930c3f1319d11ac5e3bd4f602943be7e2c3fc1ff42b27f49789667b51d0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.10.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:dfbd86de93f360a7d25008d9bafda21c0e872d9a906355283fa905e6f8f8f6a5
+  '1.11.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:bbe8cf7cd6493d4ffa48ababba7a654ffe4a60b20dcf9235f348e6709ca1c603
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:11806de480121b111ed90e51619f32e6aed8c99c93a9b4f680439fdc7abbc183
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:18c618b167e74c6a42e8e62c0e7a8273ffc16eb91217cba38c3992ae5d20eccd
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:63064ab6374d1512316d5f0eb1ef1b43be9dce2670bcb6560131416a119c4454
+  '1.11.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:5726f6110bfe6b49c0cfa14d0f1431527f7127f8a1d6ab457348c5492f00085a
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:daa523de4a336fcd41bd95137a4bbf797ad649519ff465001a9202304b179401
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:e15e6e420b83a15f351391a6918e5fbf7d3f0ee61cc2bcbfe44e355d6e5b9525
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:2fb25f93204a65a2cfe67c73a0403b4e260aba6776b06bf9f11f07c606960a40
+  '1.11.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:dd28943a63ec229ac3c1b6fb0875a16ca05918d05f1bdcfd1f47efcaa5391cd0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:06904601f6d50cc20fc57fa5b2f4eadb21c36c9cfdf1e8558a96e6cda7e96fb7
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:0b765ba1cebde548f0daa38562bb3cc3d90f9bef3aca60108f2972c4bdfade1f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:efcf223f9b55affec28ffbd64f79435b9b90929bdd6224bd8f14eccd4821a4c8
+  '1.11.3':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.3/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:3c91118da6cf2a263e3734389b02ade09118caf789bb84b86b1c6db1c61df904
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.3/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:5d21e2b8fb0b9ae4fd735c865d0175aa51c5e2d5533541552ee2d8541979965e
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.3/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:00bac33acd6d12d83cd68efecdc3b923beb414140c9dc42403ec0ee463f05435
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.11.3/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:8b5a2db23981fa37fb1ccd99915c3cccbf4c70b6765739518168c0ebd1d7908e
+  '1.12.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.12.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:a18797c6a4e7c11e4a9101f134cf019cf24d4bcc2dd6c535037d43bc6f59dfd2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.12.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:ae15693f240581442ff0df021bdc50ff8cfd4e4284a752363d1bcd94a0f3af02
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.12.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:86c7827364c09d90fc366351cf809a4a9baec1e93da8230ccb1a1f9c12d21738
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v1.12.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:0252a9afba00aa20ecfb586250a2a6d95d0544cd2a2172813fcf36ea8fee562e
+  '2.0.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:255b4a4c262e13969e8b78f1e7898513aa92e04ffffd2b43a4503b711346aafd
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:3db3891747613e48c378ce00eda7427ec9ed10bbf80e0f4a6cccca96fa5dceb1
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:eae27a8f839863265aef1df2f40918724d5e1a885821a28e9fb78b33b852fcdb
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:7d696a0e60236057c985ac9f76b5884b9f0dc07e61412232a49de2e7065f0ab9
+  '2.0.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:72492a806f5d22ba1cc8f7199ae670539accd09ea38c5b3e6f104b62dc96f7ef
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:0c11fc82ccde3dddf0d7b735c2d10388ad904771dc9a434ff99288d4edab4c7e
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:03bd2b2d9d013346e94cf061329dfb82b971fc19edd8370beaaee55b5325b1e0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:62e7e6939a920092558cfabb5bf9e0fcbdcc2c1c68271598f6af9ff8d57d17c1
+  '2.0.3':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.3/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:901bc21a7b4e270f6609a84f20375264a1af979dbc713d8249b92a99def193f4
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.3/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:7fcb346287890cb04a047c785a3459107018f53e9188b9b6f00108da0f43fa3c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.3/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:c477eaf8266cb19130043ea3a946e312cb8e573b1a40911d9f74dbc3f8974ec6
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.3/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:952ef5f0968875693e47baa27a1f589f08ce50a79e1ee73039e737f87040d586
+  '2.0.4':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.4/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:15e911397085c8c90fb914a26ff8f5e172888af48061f4d6afb0604a9d20b864
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.4/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:878fba5306ebac7644ef3adbca704d8c8fee749df486d8b81ecdaf32e49e6684
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.4/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:4cba597a442650572bd17ddb8dd49ff5436a3aece6d5fc7568b6bd3004af88c3
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.4/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:ac6770978ab43030f0650501edfe6d25df97b885d6b34893c3061d5b2a4ba32d
+  '2.0.5':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.5/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:ddc7b7850a2fd3b8e62992498569778fbdfc9e0a36a66bb052b75f4c0e139b93
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.5/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:402538b9132c53d0f8d7f2ec7d54f6b597b31e1cdac5c59ecbf28f1fcecc2d88
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.5/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:7a1501062d9f094d6d31dd49709d9a624a394dace3ff447a6cfc3e0a50855fc0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.0.5/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:a8c85b999e6bd9bd212af4b7f7f57237e7252bf2719f323848f8698d407cfd91
+  '2.1.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.1.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:c6f0c24a77f6db823eb8ea73b3cb358458d3ae5bfae9d0fac10c497124f6ee23
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.1.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:23e10259910588b2bd8f1bebcc8aa5bf6ee6073eb5f97761fd2ae37b9628a6f2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.1.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:341f381e23a5a83f4c01f93d97888bce078886e9777572544e123ccb820b95e4
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.1.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:e67156ee17bb7e96ad675c4907d3577e61ec694342bd98fd10328aa43aee760e
+  '2.2.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.2.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:0a2d66d4b451f40f818869b8eefb3965573376f1a7c68e64a011d55c4b143248
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.2.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:84c3c002b387b6d7073732ff7dc7fa2d0f9a2771fb22318be5ffedab18ffaaaa
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.2.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:08885c9038bcd874c1b2fa55b1926c52dd0687a75c1f820c538272a28bf4177b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.2.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:ba85b468a9d560b73e382735ec100559262d78d47e4429c61eb9035b1ed1f28d
+  '2.3.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.3.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:7a2036c60aab9f7c661e7738589202549e6d96c4fc2acbfbcf7e22403fe19a00
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.3.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:63b192c2a93697bd9e3a0705766db4d02afc3ff6f890437cca4571f953dabdd3
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.3.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:db83065da8489e5c50133d51afc26df59268263e45c8860dc0d9a88946fea242
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.3.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:15992276d47ba6a55a3ca5ea73eb3704c5b2bc4b51dfae169d5b155b0b91a940
+  '2.4.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:670d582ea1a4657fc573cf9a2860150d66280f9e57f32559209c32d4ad9d5dbd
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:c49e059bf5b166f0e58a9481a6fc6b427c167e53e81ad29d4d36915672784b35
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:9754ee3dd7a6a792f13db038e0dbe427e6176e39253f7fe502bc9e3f3b9e4a04
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:16eba31f08bc019454a1020522db97e87d93e0beeb2350a201c4ec07a465f73c
+  '2.4.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:7079dff08687b45213aa552cb357d40d6f53421b8ace729ce569404eb637997d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:7f277399e4c8f0a15001826800706dd63233a13474a9c0809e4ef06a433cda3b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:5f5dbf5baaf875b809b7586f5421c385e36947bf92079d2ff573959de3326a15
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.4.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:5a60391a7ac27a7e391e75a97c4ccd0624174c4b6990c32f9213371bc4f30876
+  '2.5.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.5.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:b33507054a03d6d66fe4a39f56fb100f8533b04376dff46ea2ba2e6b20211a63
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.5.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:ce053acf61173083e7654b5a441313f6b558e50e4ed636ad95a547f9edfa7a35
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.5.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:a2c8c82dfa70ed4340493bedea407fe3930e1790fe0480f26c665f4501736e88
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.5.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:4a2b42d9dd3982f7d3c5a9da8550cb2a93dd74b8b8663b3ba29aec05b841d3df
+  '2.6.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:1a411102603443704acf2f005f34d34c88d7dc55351f2e7a6f41c63c39e868a4
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:fe25fae71c67fdc33c05a85cdd33764bd70969c3d2cb7c582bb20cbf93e05935
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:e89f77e4421bbec5f38488a2b948e49cfda1b97e3af55dad91850724880beaa7
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:24f5c011a1c5b14e9458f230f67f4700f2c89ce1d26bfee35c1f4d3570dc1ac8
+  '2.6.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:4736035e991bba6f416c99c08d02e5985534bf238732ea8464f199050e694f9f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:8d58ccc6762822710ce047dbf0d9d29ada95e5d70f300b1b6ee7cae09183b558
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:09db3428fb12fb8cf9cbb03cc5398c4a8d0234484b1dc88f10591199462068fd
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.6.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:cb03bb4706dc6bd6ef080c9bbd220a6e7d10430a65e7be2ba6be27ec7e3a9118
+  '2.7.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.7.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:34fa6c361a1cdc529e104c4fea6c66c1fd14260398e151d927555a4e57cde259
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.7.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:22f873843c019060cca4a377a9e0283ce062d6f28a4c0829da32d6353e00308e
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.7.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:35fb45c81b107764f4dbec62010d664ed803f0d284332a8f1ae72e7330218ec7
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.7.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:9b58192135733083479f30aba47dbbbc79b51db368c46cc221baa663e9c3a2c1
+  '2.8.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:775118fc58f3ba478c641f75814707603f91e8fa39d6d12e1d5327075649aad1
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:b89e94cf8c85d05d7b8a44d3e714198c41c1a52509477a94d60c11e39331f9d9
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:bec2a3ec669abdb830b69150915c9c2d1c00a5c9e2224bf1f3088cbedc514818
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:20a7961fe9ce7c78fd9e8b22c94fed89337ca1bb8a57a8961fe6e7f225f25330
+  '2.8.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:5da17b369523c22d1aae5c22b7cd50cd23401538fe02331f7a216d324473b679
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:89585c9c58bea82f2c94dd1d1a8b4add62d41347fa8699dfe31648ea23212f90
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:d868b692bad756d8a1a0dcb329a7f6b74f3bfbf173d64e5a012ce1533f97709b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:4ec3e769342035ec5bb1b8252d62536f66e430cf7c989c683d123a4e9c59f7b0
+  '2.8.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:3fc1f68bedb5e5fe52d90a54b5f71121140d77a4a85d5f6ea723bfe3e5d8fb5f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:889e0fa5732d19d611ddc1844f8101f447a8ae001469bcc572d798fb9210a404
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:0bbc9d2c373e0c939db16139610b7360c09659d240818c260604ffa2eafad51d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:4e1f7264c2730d5c07e7d201afaf3fb514859dc369e4916f07d8003964833f08
+  '2.8.3':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.3/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:b557835b862a7af4e60ad09de895a3aa2eee86dd690a9816df08b1b9e3f782ec
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.3/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:0861a8f0808647c6442912acbdde0daf6db5a61a073fef6bf5eef9074b94e07b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.3/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:9aa31125598b860d14126a55e9cc6ad1f4892bb010350ed305bcd53645b9fdf6
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.8.3/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:eaf5d3e1f1e38ed772fa1ccfbf17a95d131fbd0d3c5528355993a5c6187e1960
+  '2.9.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.9.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:cdbfda90f9e40f7b3ce50a980c129ac6d17e84ba793271149abc4d5bf9014d1b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.9.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:48c8def0e004c5980769ba03bd4107a079ab52c963e62e0d01a52bb22316c82b
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.9.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:cd204e410863b0547760b7d66fc141d0b67653d34a755952b7b8c88e13a5acc9
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.9.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:47ae6878595afe888c71a12e269584e188e6a7cefe54f9301ccf22405bad9b3b
+  '2.10.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:9b56140b88af8ba11277c24fbb8177d20196b19252ee6890390a3ab5f2773dea
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:2ffa8a4f417a19c123f2af50cba20b43331c61fe25306848391a5ad4f427969d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:9ab74fd7083efa25ff3dcf0d1039815968bd649816e0d210810c00b3ad227430
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:2188099ab1dde4a9a0ca88334fb10440eb9509bdcae93b4ef1147c7a66c8e702
+  '2.10.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:ecbd76e9e9a2b36f3b08763616182ad740522426c35043c39dff55f6470d0c37
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:8599a94ac67806c4515926462454a59476502216d1949d0077884717288a4873
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:cf3b471547c09db062c6ea33e465167ff87aebac40b0c5c8d110ba19782853f2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:8b8d1c63b71dcecb10e7c0c8a0a3e5eb56c0d7cb30ba746488caee225f809ba5
+  '2.10.2':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.2/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:53f83c920e142918b1cffd59e33bda898bec5742fc4e91f8c54fe134f27f3f74
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.2/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:6cd2b2be62992b0a801d6fc77048c67bfc8ccd8a2574ed4af34e42af383a9496
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.2/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:161238241b96d44e9813d01c31d771492790c42752a2aa23e4d5382aaf6617f5
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.10.2/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:5dbe3f27a8c9e27a1d9aa86e9101f0eb6f5cf5aebea0240b589750e424a695bd
+  '2.11.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.11.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:dbd3714ffd79f43b18b2d958301fbec94efde1ea8263cf161c2b02dd3266a542
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.11.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:b31bb8835d3f38c3d54c2dd84e9beb3ffca859f8d60be32be154884b765ae2c2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.11.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:be9f967b9df9d4581b88146e6f22f01cbaccd126f0d5eacd5cc4e72d427e1d16
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.11.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:fe4645f3abc96a5386ebe98879bba0bea2d0bf56ad7612c322e36a7b93ba04d0
+  '2.12.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.12.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:1e668e9d120db802a0a567fca88cc83eb8e89019cd602d33487bfbee2656717c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.12.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:4d69ef0ce5810a600ac321c91c1f6d2665ec82aec4cabb8a3b9fd353fc8c6e8d
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.12.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:3dd4785cf525d1029ab61177db2dc8cd303e04a73728ee611f5e1f4d2065b4ab
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.12.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:154853dd882abe1e6f8b96e169f9ca43a075df006dd33116b85d03c59a912f89
+  '2.13.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.13.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:54bb70971b88821563a1839c0d908edb94ece169e0f3bedc8ffdf8e18083c316
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.13.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:12268695592b1cd6a7384cc677dad2815a9504ed135a660df75abf7e81c9e6ab
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.13.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:47e4ad61f3d5830cf75a0b5b2432f5d9c115ab4e37505f757d7555f3ad1fe8f0
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.13.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:034fe43ebb42e8d291c6ba18b6b3a6ac9a3bb4aa548d37743340362cb021165e
+  '2.14.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:1228fd5a63fd2547b466429aecffea9a84c9f2c7df813db38504ef6399fb68f6
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:1ce64f6f445d44ed8ea8c73526baa22049144b0bfdc6b2aab28dfee107ae482f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:d7ef1efcd40776b80d60d962d02d3ad80aa94d9dce2bbe5993920d054cfb2113
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:2d8950dc3c67910aa80aa7612efddb5ee6ed53c443573f617b3ad65fef2aa084
+  '2.14.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:3b0f7b2c96a89cbbd323a1f66f7b4bf853cb4b6bac2d471e90213f8b1beb4604
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:c52bd00eddeb817090cec1daeed60665b8906c5211eeb902531826c449e0786c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:5be10038649944d1711ee4b88888301f7b88463024d72ea68cd32e039510fae7
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.14.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:67a3c99c19abc4ba58b4ab999b309b3c5899602b3f0f7ae75e296335c174c82b
+  '2.15.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.15.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:f018f65742006fc3ce4daa9e676f2710589b2bbca8ea0838e67cd9577323733e
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.15.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:c630f26264e2fe0a4f276324afb40eb76e5bac45c285460b26a1e24675ffd393
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.15.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:6ac655276f9ad8227cdae9d06c90dff8749d6fe12c1d0d2749beeafb67fdaed2
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.15.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:30ee1d0ad345eb479bc269423f1c0f2f21fc564cd634fcb115c248465358b062
+  '2.16.1':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.1/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:4036ae58db892d9b8c3acda48942b42c3c2dc7f1d293177c4096ed4baba06343
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.1/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:4f53a1643c53e588eda47158a3ac75e3bd7b7c5af181faa0f9695b4e3734fc31
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.1/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:b0904322a6cecce841506507408e1a5636643da77f143c198ab723c76bc45696
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.1/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:c92c11e33a709584dfbf3d99a0b4af0e489f0a4a23b5a46c2973479697be6988
+  '2.16.3':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.3/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:48b58d9939da1ff0a5467cdedb16db83a959046fcaff08e9cb32f697bc8a711c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.3/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:221ded12a570f9768e62078a32c2b908b9d26949608311b820bcc18c4858b225
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.3/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:ba955188eaa50e30bcb960f8e54b35b378e4a647994d6d17905f8f26af10fe5a
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.16.3/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:e2731e956a339d01a75500b164e7922fa3dd02a7315aecd35ed22d61a13fb338
+  '2.17.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.17.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:1431441cc6a9cb34ab528ccbcb889260a0bab00759e57e5927a3235303eccd00
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.17.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:ed8e081730567b88f1a48c9ec6ce266f96dd2500e17a0b6883e9848990383627
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.17.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:477d3f29855fc4d8c7f2a9e01fef5e48f7ee2ba1a03b194113c1192767d33735
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.17.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:bd64808faf487aa0deeb7a667ae154ae8f370f09739aec8c922f40faf4ff4cc2
+  '2.18.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.18.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:16c112050129c2d71d48529d9a27403a1461f6a797708033936a6acd4b596610
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.18.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:3dc9a19759935a68b6f9eb1e4cc022d0be80b709fd28ca484e3757cbac7753df
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.18.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:b440204e962d826d37011b7bd691c0102e3cc8f6899dd8f5801804f25be491d8
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.18.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:e793d1e01012c16d44bc71f0245afc95bb6a1f7812a8994284cbe2cd1ac821e5
+  '2.19.0':
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.19.0/spacetime-aarch64-apple-darwin.tar.gz
+    aarch64-apple-darwin: sha256:a63ec3e14e7671bf5b76450c0c714b85dd53e8389cb18846cbd85096508c411f
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.19.0/spacetime-x86_64-apple-darwin.tar.gz
+    x86_64-apple-darwin: sha256:00814985ac09171b7a976138a684e4b00e4f8988d8ecb792fe4c0b10fec0616c
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.19.0/spacetime-aarch64-unknown-linux-gnu.tar.gz
+    aarch64-unknown-linux-gnu: sha256:b1d41c6cfb0f58f47d0f080615f0ebea76a082641e84806065413057e6785c67
+    # https://github.com/clockworklabs/SpacetimeDB/releases/download/v2.19.0/spacetime-x86_64-unknown-linux-gnu.tar.gz
+    x86_64-unknown-linux-gnu: sha256:11d3974a5c95ba54788fb905a82df3d3a210a55c9e5c7f6c6444c757007fcb77

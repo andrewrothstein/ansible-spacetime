@@ -1,7 +1,7 @@
 ---
 # vars file for spacetime
-spacetime_os: '{{ spacetime_os_map[ansible_system] }}'
-spacetime_arch: '{{ spacetime_arch_map[ansible_architecture] }}'
+spacetime_os: '{{ spacetime_os_map[ansible_facts["system"]] }}'
+spacetime_arch: '{{ spacetime_arch_map[ansible_facts["architecture"]] }}'
 spacetime_platform: '{{ spacetime_arch }}-{{ spacetime_os }}'
 spacetime_url: '{{ spacetime_mirror }}/v{{ spacetime_ver }}/spacetime-{{ spacetime_platform }}.tar.gz'
 spacetime_checksum: '{{ spacetime_checksums[spacetime_ver][spacetime_platform] }}'
