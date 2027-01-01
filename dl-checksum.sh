@@ -37,4 +37,4 @@ dlver () {
     dl $ver unknown-linux-gnu x86_64
 }
 
-dlver ${1:-1.0.0}
+dlver ${1:-2.19.0}

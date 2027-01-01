@@ -9,15 +9,26 @@ galaxy_info:
   min_ansible_version: '2.0'
   namespace: andrewrothstein
   platforms:
+    - name: ArchLinux
+      versions:
+        - all
     - name: Debian
       versions:
         - bookworm
+        - trixie
+    - name: EL
+      versions:
+        - '10'
+        - '9'
     - name: Fedora
       versions:
-        - '40'
-        - '41'
+        - all
+    - name: Kali
+      versions:
+        - all
     - name: Ubuntu
       versions:
         - jammy
         - noble
+        - resolute
   role_name: spacetime
